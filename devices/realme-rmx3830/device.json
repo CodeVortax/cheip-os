@@ -1,0 +1,22 @@
+{
+  "name": "Realme C51 (RMX3830)",
+  "codename": "realme-rmx3830",
+  "arch": "aarch64",
+  "pmos_device": "realme-rmx3830",
+  "status": "port",
+  "maintainer": "CodeVortax",
+  "works": [],
+  "missing": [
+    "display",
+    "touch",
+    "wifi",
+    "gpu",
+    "modem",
+    "camera",
+    "audio",
+    "charging",
+    "suspend"
+  ],
+  "install": "emmc",
+  "notes": "Unisoc UMS9230 (qogirl6) / SC2730 PMIC, 4 GB RAM, eMMC, 720x1600 FT8057P-S panel. Early port: kernels and device trees build, but nothing has booted on hardware yet, so 'works' is empty on purpose. The port follows the ums9230-mainline fork (Linux 7.1), not postmarketOS mainline, and is done in https://github.com/CodeVortax/kernel-port. Not ready for the installer: no image boots and there is no postmarketOS rootfs. GPU and Wi-Fi are vendor-blob blocked (Mali, 5.15 GKI ABI) so the shell is expected to run on software rendering only, if at all."
+}
